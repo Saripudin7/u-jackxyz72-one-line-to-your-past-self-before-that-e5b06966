@@ -8,12 +8,14 @@ Entry for the [One Line to Your Past Self Before That Trade](https://make.fun/bo
 
 ## The line
 
-> Bray, jangan beli koin itu — 3,5 juta lo bakal jadi debu seminggu lagi, jual sekarang dan beli Solana.
+> Bray, jangan all-in koin itu — 3,5 juta lo jadi debu seminggu lagi, jual sekarang, simpan di Solana.
 
 One line to my past self, moments before that one trade: the 250rb that
 grew to 3,5 juta, then turned to dust holding an obscure coin that dumped —
 when the plan all along was to save in Solana. Specific, brutal, and the
-one fact that would have stopped the trade.
+one fact that would have stopped the trade. The program now also
+re-reads the written file and proves it byte-identical (SHA-256 below),
+rejects control characters, and guarantees no trailing newline.
 
 ## How it works
 
@@ -34,6 +36,6 @@ MAKEFUN_OUTPUT=/tmp/entry.txt python3 main.py
 
 ## Entry
 
-- Line: `Bray, jangan beli koin itu — 3,5 juta lo bakal jadi debu seminggu lagi, jual sekarang dan beli Solana.` (102 characters, no trailing newline)
-- SHA-256 of `/output/entry.txt`: `cab2572ec411641c2734d5c6756b45c072883faacaf0081192dd708c166b5607`
+- Line: `Bray, jangan all-in koin itu — 3,5 juta lo jadi debu seminggu lagi, jual sekarang, simpan di Solana.` (100 characters, no trailing newline)
+- SHA-256 of `/output/entry.txt`: `c5bae7543b15dc049ea8a2738d15c333430f589c73f6d6e971c049d35f72682d`
 - License: MIT
